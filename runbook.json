@@ -2,8 +2,8 @@
   "id": "create-tech-design",
   "name": "Create tech design",
   "description": "When a plan step calls for a tech design, plan it with the create-tech-design method: system design, then program design, one question per card and a sign-off on each.",
-  "author": "Human Layer",
-  "version": "1.0.0",
+  "author": "renatoastra",
+  "version": "1.0.1",
   "crew": { "file": "crew.md" },
   "skills": "skills"
 }
